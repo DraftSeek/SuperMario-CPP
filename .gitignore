@@ -1,0 +1,19 @@
+build/
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.ninja
+.ninja_deps
+.ninja_log
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+.vscode/
+# 发布打包产物
+*.zip
+release/
+highscore.txt
+
